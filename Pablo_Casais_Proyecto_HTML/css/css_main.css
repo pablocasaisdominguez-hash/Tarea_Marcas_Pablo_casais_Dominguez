@@ -1,0 +1,214 @@
+body {
+	min-height: 100vh;
+	background-color: #800080;
+}
+.tproximo{
+	color: #fff;
+	font-family: "Montserrat", sans-serif;
+	font-size: 2rem;
+	font-weight: 800;
+	text-align: center;
+}
+.juegos-destacados {
+	margin-top: 2rem;
+	font-size: clamp(2.25rem, 5vw, 3rem);
+}
+.mapa-google {
+	display: block;
+	margin: 0 auto;
+}
+.cubo-enlace {
+	color: inherit;
+	text-decoration: none;
+}
+.cubo {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	aspect-ratio: 4 / 3;
+	border-radius: 1rem;
+	background: linear-gradient(135deg, #fff, #e9d5ff);
+	box-shadow: 0 0.5rem 1rem rgb(0 0 0 / 20%);
+	color: #4b0082;
+	font-size: clamp(1rem, 3vw, 1.5rem);
+	font-weight: 800;
+	padding: 1rem;
+	text-align: center;
+	transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.cubo-grande {
+	aspect-ratio: 8 / 3;
+}
+.cubo:hover {
+	transform: scale(1.06);
+	box-shadow: 0 1rem 2rem rgb(0 0 0 / 30%);
+}
+.game-cover {
+	width: 100%;
+	max-height: 70%;
+	object-fit: contain;
+}
+@media (prefers-reduced-motion: reduce) {
+	.cubo {
+		transition: none;
+	}
+}
+
+.socio-container {
+	max-width: 1100px;
+	margin: 2rem auto;
+	padding: 0 1.25rem 3rem;
+	color: #2d2038;
+	font-family: Arial, sans-serif;
+}
+.socio-intro {
+	color: #fff;
+	margin: 2rem 0;
+	text-align: center;
+}
+.socio-intro h1 {
+	font-size: clamp(2.25rem, 5vw, 3.25rem);
+	font-weight: 800;
+}
+.socio-intro p:last-child {
+	font-size: 1.1rem;
+	margin: 0 auto;
+	max-width: 42rem;
+}
+.socio-eyebrow {
+	font-size: 0.85rem;
+	font-weight: 800;
+	letter-spacing: 0.15em;
+	margin-bottom: 0.5rem;
+}
+.socio-layout {
+	align-items: start;
+	display: grid;
+	gap: 1.5rem;
+	grid-template-columns: minmax(0, 1fr) minmax(300px, 0.85fr);
+}
+.socio-benefits,
+.socio-form-card {
+	background: #fff;
+	border-radius: 1rem;
+	box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 18%);
+	padding: clamp(1.25rem, 4vw, 2rem);
+}
+.socio-benefits h2,
+.socio-form-card h2 {
+	color: #800080;
+	font-size: clamp(1.5rem, 3vw, 2rem);
+	font-weight: 800;
+	margin-bottom: 1rem;
+}
+.benefits-list {
+	list-style: none;
+	margin: 1.5rem 0;
+	padding: 0;
+}
+.benefits-list li {
+	align-items: flex-start;
+	display: flex;
+	gap: 1rem;
+	margin-bottom: 1.5rem;
+}
+.benefit-icon {
+	align-items: center;
+	background: #f3e8f7;
+	border-radius: 50%;
+	color: #800080;
+	display: inline-flex;
+	flex: 0 0 2.75rem;
+	font-size: 1.25rem;
+	font-weight: 800;
+	height: 2.75rem;
+	justify-content: center;
+}
+.benefits-list h3 {
+	font-size: 1.1rem;
+	font-weight: 800;
+	margin: 0 0 0.25rem;
+}
+.benefits-list p,
+.socio-form-card > p {
+	margin-bottom: 0;
+}
+.socio-conditions {
+	color: #625669;
+	font-size: 0.875rem;
+}
+.socio-conditions a {
+	color: #700070;
+	font-weight: 700;
+}
+.socio-form-card .form-label {
+	font-weight: 700;
+}
+.socio-submit {
+	background: #800080;
+	color: #fff;
+	font-weight: 700;
+	width: 100%;
+}
+.socio-submit:hover,
+.socio-submit:focus {
+	background: #640064;
+	color: #fff;
+}
+.socio-status {
+	color: #640064;
+	font-weight: 700;
+	margin: 0.75rem 0 0;
+}
+@media (max-width: 767.98px) {
+	.socio-layout {
+		grid-template-columns: 1fr;
+	}
+}
+
+.legal-container {
+	max-width: 1100px;
+	margin: 2rem auto;
+	padding: 0 1.25rem 3rem;
+}
+.legal-content {
+	background: #fff;
+	border-radius: 1rem;
+	box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 18%);
+	color: #2d2038;
+	padding: clamp(1.5rem, 5vw, 3.5rem);
+	font-family: "Montserrat", Arial, sans-serif;
+	line-height: 1.7;
+}
+.legal-content h1 {
+	color: #800080;
+	font-size: clamp(2rem, 5vw, 3.25rem);
+	font-weight: 800;
+	margin-bottom: 1.5rem;
+}
+.legal-content h2 {
+	color: #800080;
+	font-size: clamp(1.35rem, 3vw, 1.8rem);
+	font-weight: 800;
+	margin-top: 2.25rem;
+}
+.legal-content h3 {
+	font-size: 1.1rem;
+	font-weight: 800;
+	margin-top: 1.5rem;
+}
+.legal-content a {
+	color: #800080;
+	font-weight: 700;
+}
+.datos-contacto {
+	background: #f6f1f8;
+	border-radius: 0.5rem;
+	padding: 1rem 1.25rem;
+}
+.correo {
+	color: #800080;
+	font-weight: 700;
+	text-decoration: underline;
+}
